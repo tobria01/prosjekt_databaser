@@ -1,0 +1,6 @@
+# Set default behavior for all files
+* text=auto
+
+# Force LF line endings for SQL and Python files to prevent CRLF warnings
+*.sql text eol=lf
+*.py text eol=lf
